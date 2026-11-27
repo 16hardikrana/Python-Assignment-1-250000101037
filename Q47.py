@@ -1,0 +1,6 @@
+numbers_list = list()
+letters_tuple = tuple("ABC")
+student_dict = dict(name="Hardik", roll=250000101037)
+print("list():", numbers_list)
+print("tuple():", letters_tuple)
+print("dict():", student_dict)
